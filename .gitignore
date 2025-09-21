@@ -1,0 +1,17 @@
+# Terraform Files
+**/.terraform/
+**/*.tfstate
+**/*.tfstate.*
+**/*.tfvars
+**/*.tfvars.json
+**/override.tf
+**/override.tf.json
+**/.terraform.lock.hcl
+
+# Generated Manifests
+**/*.yaml
+**/*.yml
+
+# OS Files
+.DS_Store
+Thumbs.db
